@@ -133,7 +133,7 @@
     document.getElementById("infoDialog").showModal();
   }
   document.getElementById("myChat").onclick = () =>
-    info("채팅 기능은 아직 준비 중이에요.");
+    location.assign("chat.html");
   document.getElementById("logout").onclick = () =>
     info(
       "현재는 로그인 없이 사용하는 데모예요. 로그아웃할 계정은 없으며, 판매글과 프로필은 이 브라우저에 보관됩니다.",

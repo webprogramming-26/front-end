@@ -164,5 +164,5 @@ sellForm.addEventListener("submit", (event) => {
     publishProduct.disabled = false;
     return;
   }
-  location.assign("detail.html?id=" + encodeURIComponent(product.id));
+  location.assign("sell-complete.html?id=" + encodeURIComponent(product.id) + (editId ? "&edited=1" : ""));
 });

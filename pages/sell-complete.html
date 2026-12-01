@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>판매글 등록 완료 - 슝책마켓</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-pages.css" />
+  <link rel="stylesheet" href="../css/account-search.css" />
+  <link rel="stylesheet" href="../css/extra-pages.css" />
+</head>
+<body class="product-page workspace-page extra-page">
+  <div id="header"></div>
+  <main class="container workspace-main complete-main">
+    <section class="surface complete-panel" id="completePanel" hidden>
+      <div class="complete-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6" /></svg></div>
+      <h1 id="completeTitle">판매글이 등록됐어요</h1>
+      <p class="muted">등록한 글은 마이페이지에서 수정하거나 관리할 수 있어요.</p>
+      <article class="complete-preview"><img id="completeImage" alt="등록한 책" /><div><span class="badge selling">판매중</span><h2 id="completeBookTitle"></h2><p class="complete-price" id="completePrice"></p><p class="muted" id="completeMeta"></p></div></article>
+      <div class="complete-actions"><a class="btn-primary" id="viewCompletedProduct">등록한 글 보기</a><a class="btn-outline" href="mypage.html">내 판매글 관리</a></div>
+      <a class="complete-more" href="sell.html">다른 전공책도 판매하기</a>
+    </section>
+    <section class="surface complete-panel" id="completeMissing" hidden><h1>판매글을 찾을 수 없어요.</h1><p class="muted">마이페이지에서 등록한 글을 확인해 주세요.</p><a class="complete-more" href="mypage.html">내 판매글 보기</a></section>
+  </main>
+  <div id="footer"></div>
+  <script src="../js/products.js"></script>
+  <script src="../js/main.js" data-root="../" data-round-header></script>
+  <script src="../js/sell-complete.js"></script>
+</body>
+</html>
