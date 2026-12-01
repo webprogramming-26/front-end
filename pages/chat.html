@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>채팅 - 슝책마켓</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-pages.css" />
+  <link rel="stylesheet" href="../css/account-search.css" />
+  <link rel="stylesheet" href="../css/extra-pages.css" />
+</head>
+<body class="product-page workspace-page extra-page">
+  <div id="header"></div>
+  <main class="container workspace-main">
+    <h1>채팅</h1>
+    <div class="surface chat-layout">
+      <aside class="room-list"><h2>대화 목록 <span id="roomCount"></span></h2><div id="chatRooms"></div></aside>
+      <section class="conversation" aria-label="판매자와의 대화">
+        <header class="conversation-heading"><h2 id="chatSeller"></h2><p id="chatDepartment" class="muted"></p></header>
+        <a class="chat-product" id="chatProduct"></a>
+        <div class="messages" id="chatMessages" aria-label="대화 내용" aria-live="polite"></div>
+        <form class="chat-composer" id="messageForm">
+          <div class="composer-row"><input id="messageInput" aria-label="메시지" placeholder="메시지를 입력하세요" maxlength="1000" required /><button class="btn-primary" type="submit">전송</button></div>
+          <button class="text-button appointment-open" id="openAppointment" type="button">약속 제안</button>
+          <p id="chatError" role="alert" class="sell-error" hidden></p>
+        </form>
+      </section>
+    </div>
+    <p class="surface chat-guide"><span aria-hidden="true">✓</span>거래 시 책 상태를 직접 확인하세요.</p>
+  </main>
+  <dialog id="appointmentDialog" aria-labelledby="appointmentTitle">
+    <form id="appointmentForm">
+      <div class="dialog-heading"><h2 id="appointmentTitle">거래 약속 제안</h2><button class="text-button" id="closeAppointment" type="button">닫기</button></div>
+      <div class="room-summary dialog-product" id="appointmentProduct"></div>
+      <label class="field">날짜<input name="date" type="date" required /></label>
+      <label class="field">시간<input name="time" type="time" value="15:00" required /></label>
+      <label class="field">거래 장소<select name="building"><option>정보과학관</option><option>중앙도서관</option><option>베어드홀</option><option>학생회관</option></select></label>
+      <label class="field">상세 장소<input name="spot" value="1층 로비" maxlength="60" required /></label>
+      <p class="muted">상대방이 수락하면 약속이 확정돼요.</p>
+      <div class="dialog-actions"><button class="btn-outline" id="cancelAppointment" type="button">취소</button><button class="btn-primary" type="submit">약속 제안 보내기</button></div>
+    </form>
+  </dialog>
+  <div id="footer"></div>
+  <script src="../js/products.js"></script>
+  <script src="../js/main.js" data-root="../" data-round-header></script>
+  <script src="../js/chat.js"></script>
+</body>
+</html>
